@@ -40,10 +40,11 @@
 
 每個作品都附上「解決什麼問題」與主要限制。CI badge 會即時連到該 repo 的 GitHub Actions，可直接點開查看最新結果。
 
-###  資料品質與資料契約
+###  資料品質與營運報表
 | 專案 | 解決的問題 | 狀態 |
 |------|-----------|------|
 | [**yolab-excel-auditor**](https://github.com/Yakitori197/yolab-excel-auditor) | 上傳 Excel／CSV，在瀏覽器內完成 14 項資料品質健檢與 0–100 可解釋評分；檔案不會上傳到伺服器 | [![CI](https://github.com/Yakitori197/yolab-excel-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-excel-auditor/actions/workflows/ci.yml) [線上 Demo](https://yakitori197.github.io/yolab-excel-auditor/) |
+| [**yolab-sales-dashboard**](https://github.com/Yakitori197/yolab-sales-dashboard) | 把 POS／電商匯出的銷售明細（CSV／XLSX）變成營運報表：營收、毛利、客單價、趨勢與同期比較；只在瀏覽器內計算，匯出只含彙總值 | [![CI](https://github.com/Yakitori197/yolab-sales-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-sales-dashboard/actions/workflows/ci.yml) [線上 Demo](https://yakitori197.github.io/yolab-sales-dashboard/) |
 | [**yolab-data-contract-guard**](https://github.com/Yakitori197/yolab-data-contract-guard) | 偵測 CSV／JSON／NDJSON 的 schema drift 與 breaking change，提供 CLI 與 GitHub Action；報告只含位置與統計，不輸出原始值 | [![CI](https://github.com/Yakitori197/yolab-data-contract-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-data-contract-guard/actions/workflows/ci.yml) 尚未發布到 npm |
 
 ###  開發者工具與 AI Agent 安全
@@ -51,6 +52,11 @@
 |------|-----------|------|
 | [**yolab-agent-skill-guard**](https://github.com/Yakitori197/yolab-agent-skill-guard) | 離線掃描 `SKILL.md`、`AGENTS.md`、`CLAUDE.md` 等 AI agent 指令檔，找出內嵌憑證、破壞性指令、prompt injection 與未固定版本的相依；單一 Go 執行檔，輸出可重現 | [![CI](https://github.com/Yakitori197/yolab-agent-skill-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-agent-skill-guard/actions/workflows/ci.yml) |
 | [**yolab-devlog**](https://github.com/Yakitori197/yolab-devlog) | 自架的工程工作日誌：技術決策、事故時間軸、筆記與程式片段集中管理；單一 SQLite 檔、不對外連線 | [![CI](https://github.com/Yakitori197/yolab-devlog/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-devlog/actions/workflows/ci.yml) |
+
+###  爬蟲與資料整合
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-web-watch**](https://github.com/Yakitori197/yolab-web-watch) | 用 YAML 設定要觀察的網頁，定時擷取成結構化資料並比對新增／刪除／欄位變動，再推送 Discord 或 LINE 通知；預設遵守 robots.txt、限速、阻擋內網位址，附可離線執行的示範 | [![CI](https://github.com/Yakitori197/yolab-web-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-web-watch/actions/workflows/ci.yml) |
 
 ###  金融資料與聊天機器人
 | 專案 | 解決的問題 | 狀態 |
