@@ -84,10 +84,10 @@
 
 ## 📫 聯絡我
 
-如果您有專案需求或合作洽詢，歡迎透過以下方式聯繫：
+有專案需求或想先聊聊流程，請到官網的聯絡區，用 LINE 或需求表單留言。第一次諮詢不收費。
 
+[![聯絡 YoLab](https://img.shields.io/badge/💬_LINE／需求表單-到官網聯絡-06C755?style=for-the-badge)](https://yakitori197.github.io/YoLab/#contact)
 [![Website](https://img.shields.io/badge/🌐_YoLab_官網-blue?style=for-the-badge)](https://yakitori197.github.io/YoLab/)
-[![Email](https://img.shields.io/badge/📧_Email-聯絡我-red?style=for-the-badge)](mailto:sweiyo1997@gmail.com)
 
 ---
 
