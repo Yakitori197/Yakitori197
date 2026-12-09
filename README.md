@@ -17,6 +17,10 @@
 ![LINE](https://img.shields.io/badge/LINE_Bot-00C300?style=for-the-badge&logo=line&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord_Bot-5865F2?style=for-the-badge&logo=discord&logoColor=white)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 
 ---
 
@@ -34,32 +38,56 @@
 
 ##  精選專案
 
+每個作品都附上「解決什麼問題」與主要限制。CI badge 會即時連到該 repo 的 GitHub Actions，可直接點開查看最新結果。
+
+###  資料品質與營運報表
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-excel-auditor**](https://github.com/Yakitori197/yolab-excel-auditor) | 上傳 Excel／CSV，在瀏覽器內完成 14 項資料品質健檢與 0–100 可解釋評分；檔案不會上傳到伺服器 | [![CI](https://github.com/Yakitori197/yolab-excel-auditor/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-excel-auditor/actions/workflows/ci.yml) [線上 Demo](https://yakitori197.github.io/yolab-excel-auditor/) |
+| [**yolab-sales-dashboard**](https://github.com/Yakitori197/yolab-sales-dashboard) | 把 POS／電商匯出的銷售明細（CSV／XLSX）變成營運報表：營收、毛利、客單價、趨勢與同期比較；只在瀏覽器內計算，匯出只含彙總值 | [![CI](https://github.com/Yakitori197/yolab-sales-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-sales-dashboard/actions/workflows/ci.yml) [線上 Demo](https://yakitori197.github.io/yolab-sales-dashboard/) |
+| [**yolab-data-contract-guard**](https://github.com/Yakitori197/yolab-data-contract-guard) | 偵測 CSV／JSON／NDJSON 的 schema drift 與 breaking change，提供 CLI 與 GitHub Action；報告只含位置與統計，不輸出原始值 | [![CI](https://github.com/Yakitori197/yolab-data-contract-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-data-contract-guard/actions/workflows/ci.yml) 尚未發布到 npm |
+
+###  開發者工具與 AI Agent 安全
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-agent-skill-guard**](https://github.com/Yakitori197/yolab-agent-skill-guard) | 離線掃描 `SKILL.md`、`AGENTS.md`、`CLAUDE.md` 等 AI agent 指令檔，找出內嵌憑證、破壞性指令、prompt injection 與未固定版本的相依；單一 Go 執行檔，輸出可重現 | [![CI](https://github.com/Yakitori197/yolab-agent-skill-guard/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-agent-skill-guard/actions/workflows/ci.yml) |
+| [**yolab-devlog**](https://github.com/Yakitori197/yolab-devlog) | 自架的工程工作日誌：技術決策、事故時間軸、筆記與程式片段集中管理；單一 SQLite 檔、不對外連線 | [![CI](https://github.com/Yakitori197/yolab-devlog/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-devlog/actions/workflows/ci.yml) |
+
+###  爬蟲與資料整合
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-web-watch**](https://github.com/Yakitori197/yolab-web-watch) | 用 YAML 設定要觀察的網頁，定時擷取成結構化資料並比對新增／刪除／欄位變動，再推送 Discord 或 LINE 通知；預設遵守 robots.txt、限速、阻擋內網位址，附可離線執行的示範 | [![CI](https://github.com/Yakitori197/yolab-web-watch/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-web-watch/actions/workflows/ci.yml) |
+
+###  金融資料與聊天機器人
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-quote**](https://github.com/Yakitori197/yolab-quote) | 台股／美股統一行情 API，多個資料來源自動備援；加密貨幣只有市場模型，需自行註冊資料來源 | [![CI](https://github.com/Yakitori197/yolab-quote/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/yolab-quote/actions/workflows/ci.yml) |
+| [**Discord_StockBot**](https://github.com/Yakitori197/Discord_StockBot) | Discord 股票查詢機器人：台股／美股／指數、等級與角色獎勵，支援 PostgreSQL 持久化 | 使用 yolab-quote v0.1.1 |
+| [**Stock_LineBot_Public**](https://github.com/Yakitori197/Stock_LineBot_Public) | 台股／美股 LINE 報價機器人（開源版，Flask + LINE Messaging API） | 使用 yolab-quote v0.1.1 |
+| [**yolab-paper-trading-lab**](https://github.com/Yakitori197/yolab-paper-trading-lab) | 用自己的指標與參數做加密貨幣紙上交易：計入手續費、滑價與資金費率，帳目可重現；不碰真錢、沒有下單路徑 | [![tests](https://github.com/Yakitori197/yolab-paper-trading-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/Yakitori197/yolab-paper-trading-lab/actions/workflows/tests.yml) |
+
 ###  工業 AI 視覺
-| 專案 | 說明 |
-|------|------|
-| [**CCD_System**](https://github.com/Yakitori197/CCD_System) | 產線 AOI 自動光學檢測系統 v1.2：YOLOv8 推理、OK/NG 判定策略分層、序列埠硬體剔除整合、可擴充工業相機介面 |
-| [**Yolov8_TrainSystem**](https://github.com/Yakitori197/Yolov8_TrainSystem) | 完整的 YOLO 訓練系統，支援多攝影機、標註、訓練一條龍 |
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**CCD_System**](https://github.com/Yakitori197/CCD_System) | 產線 AOI 自動光學檢測 v1.2：YOLOv8 推理、OK/NG 判定策略分層、序列埠硬體剔除、可擴充工業相機介面 | 需相機與序列設備 |
+| [**Yolov8_TrainSystem**](https://github.com/Yakitori197/Yolov8_TrainSystem) | YOLOv8 一條龍訓練工具：多攝影機擷取、標註、訓練、即時辨識與批次分檔 | 需自備影像資料 |
 
-###  聊天機器人
-| 專案 | 說明 |
-|------|------|
-| [**Stock_LineBot_Public**](https://github.com/Yakitori197/Stock_LineBot_Public) | 台股美股 LINE 機器人（開源版） |
-| [**Discord_StockBot**](https://github.com/Yakitori197/Discord_StockBot) | Discord 股票查詢機器人 |
-
-###  實用工具
-| 專案 | 說明 |
-|------|------|
-| [**BatchExtractor**](https://github.com/Yakitori197/-BatchExtractor-) | 批次壓縮檔解壓工具 |
-| [**GitHub_UploadSystem**](https://github.com/Yakitori197/GitHub_UploadSystem) | Python 模組化專案樣板 |
+###  實用工具與學習資源
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**build-your-own-data-stack**](https://github.com/Yakitori197/build-your-own-data-stack) | 以「親手重建」學資料基礎設施的學習地圖：資料庫、儲存引擎、查詢引擎、訊息佇列 | [![CI](https://github.com/Yakitori197/build-your-own-data-stack/actions/workflows/ci.yml/badge.svg)](https://github.com/Yakitori197/build-your-own-data-stack/actions/workflows/ci.yml) |
+| [**Quiz-Station**](https://github.com/Yakitori197/Quiz-Station) | 品管與建築師考題線上練習：年度／法規篩選、錯題紀錄、法規修正提醒；2025 年答案尚無官方逐題來源可核對 | [線上練習](https://yakitori197.github.io/Quiz-Station/) |
+| [**BatchExtractor**](https://github.com/Yakitori197/-BatchExtractor-) | 批次遞迴解壓巢狀壓縮檔的 Windows 工具（7-Zip 後端，中英雙語 GUI） | Windows |
+| [**GitHub_UploadSystem**](https://github.com/Yakitori197/GitHub_UploadSystem) | 新手向 Python 模組化專案樣板，含設定管理與單元測試 | [![tests](https://github.com/Yakitori197/GitHub_UploadSystem/actions/workflows/python-tests.yml/badge.svg)](https://github.com/Yakitori197/GitHub_UploadSystem/actions/workflows/python-tests.yml) |
 
 ---
 
 ## 📫 聯絡我
 
-如果您有專案需求或合作洽詢，歡迎透過以下方式聯繫：
+有專案需求或想先聊聊流程，請到官網的聯絡區，用 LINE 或需求表單留言。第一次諮詢不收費。
 
+[![聯絡 YoLab](https://img.shields.io/badge/💬_LINE／需求表單-到官網聯絡-06C755?style=for-the-badge)](https://yakitori197.github.io/YoLab/#contact)
 [![Website](https://img.shields.io/badge/🌐_YoLab_官網-blue?style=for-the-badge)](https://yakitori197.github.io/YoLab/)
-[![Email](https://img.shields.io/badge/📧_Email-聯絡我-red?style=for-the-badge)](mailto:sweiyo1997@gmail.com)
 
 ---
 
