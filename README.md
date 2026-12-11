@@ -12,6 +12,7 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-7A6418?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude_API-C0502E?style=for-the-badge&logo=claude&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0B8C74?style=for-the-badge&logo=fastapi&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-6B3FD4?style=for-the-badge&logo=opencv&logoColor=white)
@@ -20,7 +21,6 @@
 ![Node.js](https://img.shields.io/badge/Node.js-3E7E2F?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00819E?style=for-the-badge&logo=go&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-9B3B6E?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-7A6418?style=for-the-badge&logo=sqlite&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-56606E?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
