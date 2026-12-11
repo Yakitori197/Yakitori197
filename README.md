@@ -2,8 +2,8 @@
 
 ###  YoLab 工作室 | 專為中小企業打造客製化解決方案
 
-我是一位專注於 **AI 視覺檢測**、**自動化系統** 與 **聊天機器人** 開發的軟體工程師。  
-擅長將複雜的技術需求轉化為實用、穩定的系統，協助企業提升效率與競爭力。
+幫工廠與辦公室把每天重複、容易出錯的工作交給系統：抄寫、核對、盤點、報表。  
+對不上的地方系統會標出來，由人確認後才動帳；做完附原始碼與文件，換人也接得下去。
 
 ---
 
@@ -44,6 +44,15 @@
 ##  精選專案
 
 每個作品都附上「解決什麼問題」與主要限制。CI badge 會即時連到該 repo 的 GitHub Actions，可直接點開查看最新結果。
+
+###  工廠與辦公室 Demo
+| 專案 | 解決的問題 | 狀態 |
+|------|-----------|------|
+| [**yolab-workorder**](https://github.com/Yakitori197/yolab-workorder) | 工廠工單派工、手機品檢與良率報表在同一套系統；Excel 匯入前先預覽、標出重複料號 | [![CI](https://img.shields.io/github/actions/workflow/status/Yakitori197/yolab-workorder/ci.yml?branch=main&label=CI&logo=github)](https://github.com/Yakitori197/yolab-workorder/actions/workflows/ci.yml) |
+| [**yolab-aoi-demo**](https://github.com/Yakitori197/yolab-aoi-demo) | 不需相機就能試的 AOI：判定 OK／NG、框出瑕疵位置與差異熱點；使用合成影像，不代表產線良率 | [![CI](https://img.shields.io/github/actions/workflow/status/Yakitori197/yolab-aoi-demo/ci.yml?branch=main&label=CI&logo=github)](https://github.com/Yakitori197/yolab-aoi-demo/actions/workflows/ci.yml) |
+| [**yolab-doc-entry**](https://github.com/Yakitori197/yolab-doc-entry) | 訂單、送貨單、發票的 PDF 或手機照片自動抓欄位；金額不對、統編不符、單號重複都標出來，確認後才匯出 | [![CI](https://img.shields.io/github/actions/workflow/status/Yakitori197/yolab-doc-entry/offline.yml?branch=main&label=CI&logo=github)](https://github.com/Yakitori197/yolab-doc-entry/actions/workflows/offline.yml) |
+| [**yolab-reconcile**](https://github.com/Yakitori197/yolab-reconcile) | 帳實核對：手機盤點，採購、進貨、發票、收款自動配對，只列出對不上的項目並算出影響金額；人確認後才結案 | [![CI](https://img.shields.io/github/actions/workflow/status/Yakitori197/yolab-reconcile/demo.yml?branch=main&label=CI&logo=github)](https://github.com/Yakitori197/yolab-reconcile/actions/workflows/demo.yml) |
+| [**yolab-doc-qa**](https://github.com/Yakitori197/yolab-doc-qa) | 企業文件問答：中文問規章與規格，答案附原文來源，查不到就說查不到，權限外的文件看不到 | [![CI](https://img.shields.io/github/actions/workflow/status/Yakitori197/yolab-doc-qa/ci.yml?branch=main&label=CI&logo=github)](https://github.com/Yakitori197/yolab-doc-qa/actions/workflows/ci.yml) |
 
 ###  資料品質與營運報表
 | 專案 | 解決的問題 | 狀態 |
