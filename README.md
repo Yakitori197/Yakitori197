@@ -27,13 +27,17 @@
 
 ##  接案服務項目
 
-| 服務類型 | 說明 |
-|---------|------|
-|  **工業視覺檢測 (AOI)** | 深度學習模型、OK/NG 自動判定、產線整合 |
-|  **聊天機器人開發** | Bot 客製化開發 |
-|  **爬蟲與自動化** | 網頁爬蟲、自動化腳本、排程系統 |
-|  **資料系統開發** | API 串接、資料整合紀錄 |
-|  **Python 工具開發** | 客製化腳本、批次處理工具、系統整合 |
+每項服務都有對應的 Demo，可以先看實際畫面再談需求。
+
+| 服務 | 幫你省下什麼 | 先看 Demo |
+|------|-------------|-----------|
+| **工廠工單與品檢** | 派工、手機品檢、良率報表在同一套系統，不用紙本抄回來再打進 Excel | [yolab-workorder](https://github.com/Yakitori197/yolab-workorder) |
+| **AOI 瑕疵檢測** | 相機判定 OK／NG 並框出瑕疵位置，減少人眼全檢 | [yolab-aoi-demo](https://github.com/Yakitori197/yolab-aoi-demo) |
+| **單據辨識入帳** | 訂單、送貨單、發票的 PDF 或照片自動抓欄位，錯的標出來，確認後匯出 | [yolab-doc-entry](https://github.com/Yakitori197/yolab-doc-entry) |
+| **帳實核對** | 手機盤點，採購、進貨、發票、收款自動配對，只看對不上的項目 | [yolab-reconcile](https://github.com/Yakitori197/yolab-reconcile) |
+| **企業文件問答（AI）** | 員工用中文問規章與規格，答案附原文來源，權限外的文件查不到 | [yolab-doc-qa](https://github.com/Yakitori197/yolab-doc-qa) |
+| **爬蟲與通知** | 網站資料定時抓取、比對變動，推送到 LINE 或 Discord | [yolab-web-watch](https://github.com/Yakitori197/yolab-web-watch) |
+| **報表與資料整理** | Excel／CSV 健檢與營運報表，要看的數字打開就有 | [yolab-sales-dashboard](https://github.com/Yakitori197/yolab-sales-dashboard) |
 
 ---
 
